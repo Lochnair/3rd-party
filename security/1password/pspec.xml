@@ -11,7 +11,7 @@
         <Summary>A multiplatform password manager</Summary>
         <Description>A multiplatform password manager</Description>
         <License>Custom</License>
-        <Archive sha1sum="60508ccd9338f493961dd32fb134d18afd4c48ad" type="binary">https://downloads.1password.com/linux/tar/stable/x86_64/1password-8.12.8.x64.tar.gz</Archive>
+        <Archive sha1sum="500e6b56658e7364f559357bc4f78cb1757cf09d" type="binary">https://downloads.1password.com/linux/tar/stable/x86_64/1password-8.12.22.x64.tar.gz</Archive>
         <BuildDependencies>
             <Dependency>binutils</Dependency>
         </BuildDependencies>
@@ -35,6 +35,13 @@
     </Package>
 
     <History>
+        <Update release="4">
+            <Date>03-06-2026</Date>
+            <Version>8.12.22</Version>
+            <Comment>Update to 8.12.22</Comment>
+            <Name>Nils Andreas Svee</Name>
+            <Email>me@lochnair.net</Email>
+        </Update>
         <Update release="3">
             <Date>04-04-2026</Date>
             <Version>8.12.8</Version>
